@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Smart Exam Invigilation System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Smart Exam Invigilation System</div>
+        <div class="navbar-links">
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/login">Login</a>
+        </div>
+    </nav>
+    <main class="admin-main" style="max-width: 450px;">
+        <section class="admin-section">
+            <h2>Student Registration</h2>
+            {% if error %}
+            <p style="color: #b71c1c; font-weight: 500;">{{ error }}</p>
+            {% endif %}
+            <form method="POST" action="/register" class="admin-form">
+                <input type="text" name="name" placeholder="Full Name (e.g. Aniket Kumar 12310934)" required>
+                <input type="text" name="username" placeholder="Username / Roll No" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Register</button>
+            </form>
+            <p style="margin-top: 1em; font-size: 0.95em; color: #555;">
+                Already have an account? <a href="/login">Login here</a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>
