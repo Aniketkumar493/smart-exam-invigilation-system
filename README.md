@@ -118,4 +118,4 @@ Smart/
 
 - **Aniket Kumar** (`12310934`)
 - **Melbin Roy** (`12307083`)
-- **Lal Vamsi Venkat** (`12311060`) ('12310934')
+- **Lal Vamsi Venkat** (`12311060`)
